@@ -734,8 +734,9 @@ THEN: Set fan speed to 80% (triggers speed 4)
 
 ### Homey Integration
 
-- **Homey Matter Support:** https://support.homey.app/hc/en-us/articles/4406170321948-Matter
-- **Homey Thread Support:** https://support.homey.app/hc/en-us/articles/8687554316572-Thread
+- **Homey Matter Support:** https://support.homey.app/hc/en-us/articles/9075551662108-Add-a-Matter-device-to-Homey
+- **Homey Matter Device Types:** https://support.homey.app/hc/en-us/articles/29238483093916-Matter-device-types-supported-by-Homey
+- **Homey Thread Support:** https://support.homey.app/hc/en-us/articles/12010766903580-Thread-for-Homey-Pro-and-Homey-Pro-mini
 
 ---
 
